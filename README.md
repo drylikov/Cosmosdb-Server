@@ -1,5 +1,11 @@
 # Cosmosdb-Server
 
+
+[![npm version](https://img.shields.io/npm/v/@drylikov/cosmosdb-server.svg)](https://www.npmjs.com/package/@drylikov/cosmosdb-server)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![for Cosmos DB](https://img.shields.io/badge/for-Cosmos%20DB-0078D4?logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/azure/cosmos-db/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
+
 A Cosmos DB server implementation for testing your apps locally.
 
 ```js
@@ -78,5 +84,10 @@ It may not support newly added features yet. Please report on the Github issue i
 ## Developing
 
 To build the project, use `yarn build`.
+
+
+## License
+
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
 
 To run the server from development code, after building, use `node lib/cli.js`.
