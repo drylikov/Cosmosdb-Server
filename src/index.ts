@@ -35,8 +35,8 @@ const generateRequestHandler = ({
         body = { message: err.message };
         res.statusCode = 500;
       }
-      if (res.statusCode > 399 && !body.message) {
-        body.message = "";
+      if (res.statusCode > 399 && (!body || !body.message)) {
+        body = { ...(body || {}), message: "" };
       }
     } else {
       res.statusCode = 400;
