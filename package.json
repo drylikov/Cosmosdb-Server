@@ -1,11 +1,11 @@
 {
-  "name": "@vercel/cosmosdb-server",
+  "name": "@drylikov/cosmosdb-server",
   "version": "0.15.0",
   "description": "A Cosmos DB server implementation",
   "license": "MIT",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
-  "repository": "github:vercel/cosmosdb-server",
+  "repository": "github:drylikov/cosmosdb-server",
   "files": [
     "cert.pem",
     "key.pem",
