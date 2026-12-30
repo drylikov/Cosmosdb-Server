@@ -1,4 +1,4 @@
-# Cosmosdb-Server
+# Cosmosdb Server
 
 <a href="https://github.com/drylikov/Cosmosdb-Server/actions/workflows/ci.yml"><img src="https://github.com/drylikov/Cosmosdb-Server/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
